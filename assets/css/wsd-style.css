@@ -1,0 +1,17 @@
+.wsd-sales-count {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    padding: 12px 14px;
+    background: #f9f9f9;
+    border-left: 5px solid #f42a41;
+}
+
+.wsd-sales-count .wsd-number {
+    font-weight: 600;
+}
+
+.wsd-sales-count .wsd-prefix,
+.wsd-sales-count .wsd-suffix {
+    opacity: 0.9;
+}

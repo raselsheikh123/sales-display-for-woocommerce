@@ -1,0 +1,148 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Sales Display for WooCommerce\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-09 15:16+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.2; wp-6.9.1; php-8.3.26\n"
+"X-Domain: sales-display-for-woocommerce"
+
+#: includes/class-wsd-settings.php:385
+msgid "After Add To Cart"
+msgstr ""
+
+#: includes/class-wsd-settings.php:377
+msgid "After Price"
+msgstr ""
+
+#: includes/class-wsd-settings.php:149
+msgid "Background Color"
+msgstr ""
+
+#: includes/class-wsd-settings.php:381
+msgid "Before Add To Cart"
+msgstr ""
+
+#: includes/class-wsd-settings.php:181
+msgid "Border Bottom Width"
+msgstr ""
+
+#: includes/class-wsd-settings.php:197
+msgid "Border Color"
+msgstr ""
+
+#: includes/class-wsd-settings.php:189
+msgid "Border Left Width"
+msgstr ""
+
+#: includes/class-wsd-settings.php:205
+msgid "Border Radius"
+msgstr ""
+
+#: includes/class-wsd-settings.php:173
+msgid "Border Right Width"
+msgstr ""
+
+#: includes/class-wsd-settings.php:165
+msgid "Border Top Width"
+msgstr ""
+
+#: includes/class-wsd-settings.php:360
+msgid "Display even when sales is 0"
+msgstr ""
+
+#: includes/class-wsd-settings.php:109
+msgid "Display Position"
+msgstr ""
+
+#: includes/class-wsd-settings.php:342
+msgid "Display sales counter on shop page"
+msgstr ""
+
+#. Description of the plugin
+msgid "Display WooCommerce product sales count with customizable styling."
+msgstr ""
+
+#: includes/class-wsd-settings.php:324
+msgid "Enable sales counter display"
+msgstr ""
+
+#: includes/class-wsd-settings.php:85
+msgid "Enable Sales Display"
+msgstr ""
+
+#: includes/class-wsd-settings.php:133
+msgid "Font Size"
+msgstr ""
+
+#: includes/class-wsd-settings.php:71 includes/class-wsd-settings.php:616
+msgid "General Settings"
+msgstr ""
+
+#: includes/class-wsd-settings.php:78
+msgid "General Style"
+msgstr ""
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "https://alterdiv.com"
+msgstr ""
+
+#: includes/class-wsd-settings.php:157
+msgid "Padding"
+msgstr ""
+
+#: includes/class-wsd-settings.php:117
+msgid "Prefix Text"
+msgstr ""
+
+#. Author of the plugin
+msgid "Rasel"
+msgstr ""
+
+#: includes/class-wsd-settings.php:47
+msgid "Sales Display"
+msgstr ""
+
+#. Name of the plugin
+msgid "Sales Display for WooCommerce"
+msgstr ""
+
+#: sales-display-for-woocommerce.php:75
+msgid ""
+"Sales Display for WooCommerce requires WooCommerce to be installed and "
+"active."
+msgstr ""
+
+#: includes/class-wsd-settings.php:46 includes/class-wsd-settings.php:608
+msgid "Sales Display for WooCommerce Settings"
+msgstr ""
+
+#: includes/class-wsd-settings.php:101
+msgid "Show On Shop Page"
+msgstr ""
+
+#: includes/class-wsd-settings.php:93
+msgid "Show Zero Sales"
+msgstr ""
+
+#: includes/class-wsd-settings.php:621
+msgid "Style"
+msgstr ""
+
+#: includes/class-wsd-settings.php:125
+msgid "Suffix Text"
+msgstr ""
+
+#: includes/class-wsd-settings.php:141
+msgid "Text Color"
+msgstr ""
