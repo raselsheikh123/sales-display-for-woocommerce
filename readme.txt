@@ -1,4 +1,4 @@
-=== Sales Display for WooCommerce ===
+=== Alterdiv Sales Display for WooCommerce ===
 Contributors: rasel
 Tags: woocommerce, sales, product sales, sales counter, ecommerce
 Requires at least: 6.0
@@ -12,7 +12,7 @@ Display the total WooCommerce product sales on single product and shop pages wit
 
 == Description ==
 
-Sales Display for WooCommerce is a lightweight WooCommerce plugin that allows you to display the total number of sales for a product directly on your store pages.
+Alterdiv Sales Display for WooCommerce is a lightweight WooCommerce plugin that allows you to display the total number of sales for a product directly on your store pages.
 
 The plugin is designed to be simple, flexible, and fully customizable. You can control where the sales counter appears and style it using various design options.
 
@@ -35,7 +35,7 @@ This plugin is fully translation-ready and follows WordPress coding standards.
 
 == Installation ==
 
-1. Upload the `sales-display-for-woocommerce` plugin folder to the `/wp-content/plugins/` directory.
+1. Upload the `alterdiv-sales-display-for-woocommerce` plugin folder to the `/wp-content/plugins/` directory.
 2. Activate the plugin through the **Plugins** screen in WordPress.
 3. Go to **WooCommerce → Sales Display** to configure the plugin settings.
 4. Adjust the display and styling options as needed.
@@ -44,7 +44,7 @@ This plugin is fully translation-ready and follows WordPress coding standards.
 
 = Does this plugin require WooCommerce? =
 
-Yes. Sales Display for WooCommerce works only if WooCommerce is installed and active.
+Yes. Alterdiv Sales Display for WooCommerce works only if WooCommerce is installed and active.
 
 = Can I display the sales counter using a shortcode? =
 
@@ -69,4 +69,4 @@ Yes. The plugin provides styling controls including font size, color, padding, b
 == Upgrade Notice ==
 
 = 1.0.0 =
-Initial release of Sales Display for WooCommerce.
+Initial release of Alterdiv Sales Display for WooCommerce.

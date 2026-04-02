@@ -1,7 +1,7 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Sales Display for WooCommerce\n"
+"Project-Id-Version: Alterdiv Sales Display for WooCommerce\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-09 15:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Loco https://localise.biz/\n"
 "X-Loco-Version: 2.8.2; wp-6.9.1; php-8.3.26\n"
-"X-Domain: sales-display-for-woocommerce"
+"X-Domain: alterdiv-sales-display-for-woocommerce"
 
 #: includes/class-wsd-settings.php:385
 msgid "After Add To Cart"
@@ -114,17 +114,17 @@ msgid "Sales Display"
 msgstr ""
 
 #. Name of the plugin
-msgid "Sales Display for WooCommerce"
+msgid "Alterdiv Sales Display for WooCommerce"
 msgstr ""
 
-#: sales-display-for-woocommerce.php:75
+#: alterdiv-sales-display-for-woocommerce.php:75
 msgid ""
-"Sales Display for WooCommerce requires WooCommerce to be installed and "
+"Alterdiv Sales Display for WooCommerce requires WooCommerce to be installed and "
 "active."
 msgstr ""
 
 #: includes/class-wsd-settings.php:46 includes/class-wsd-settings.php:608
-msgid "Sales Display for WooCommerce Settings"
+msgid "Alterdiv Sales Display for WooCommerce Settings"
 msgstr ""
 
 #: includes/class-wsd-settings.php:101

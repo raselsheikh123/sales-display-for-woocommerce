@@ -1,12 +1,13 @@
 <?php
 /**
- * Plugin Name: Sales Display for WooCommerce
+ * Plugin Name: Alterdiv Sales Display for WooCommerce
  * Description: Display WooCommerce product sales count with customizable styling.
  * Version: 1.0.0
  * Author: Rasel
  * Author URI: https://alterdiv.com
- * Text Domain: sales-display-for-woocommerce
+ * Text Domain: alterdiv-sales-display-for-woocommerce
  * Domain Path: /languages
+ * Requires Plugins: woocommerce
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  */
@@ -71,7 +72,7 @@ function wsd_woocommerce_missing_notice()
 {
     ?>
         <div class="notice notice-error">
-            <p><?php esc_html_e('Sales Display for WooCommerce requires WooCommerce to be installed and active.', 'sales-display-for-woocommerce'); ?></p>
+            <p><?php esc_html_e('Alterdiv Sales Display for WooCommerce requires WooCommerce to be installed and active.', 'alterdiv-sales-display-for-woocommerce'); ?></p>
         </div>
         <?php
 }

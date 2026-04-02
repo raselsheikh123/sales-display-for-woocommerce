@@ -43,8 +43,8 @@ class WSD_Settings
 
         add_submenu_page(
             'woocommerce',
-            __('Sales Display for WooCommerce Settings', 'sales-display-for-woocommerce'),
-            __('Sales Display', 'sales-display-for-woocommerce'),
+            __('Alterdiv Sales Display for WooCommerce Settings', 'alterdiv-sales-display-for-woocommerce'),
+            __('Sales Display', 'alterdiv-sales-display-for-woocommerce'),
             'manage_options',
             'wsd-settings',
             array($this, 'settings_page_html')
@@ -68,21 +68,21 @@ class WSD_Settings
 
         add_settings_section(
             'wsd_main_section',
-            __('General Settings', 'sales-display-for-woocommerce'),
+            __('General Settings', 'alterdiv-sales-display-for-woocommerce'),
             '__return_false',
             'wsd-settings-general'
         );
 
         add_settings_section(
             'wsd_main_style',
-            __('General Style', 'sales-display-for-woocommerce'),
+            __('General Style', 'alterdiv-sales-display-for-woocommerce'),
             '__return_false',
             'wsd-settings-style'
         );
 
         add_settings_field(
             'enable_display',
-            __('Enable Sales Display', 'sales-display-for-woocommerce'),
+            __('Enable Sales Display', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'enable_display_field'),
             'wsd-settings-general',
             'wsd_main_section'
@@ -90,7 +90,7 @@ class WSD_Settings
 
         add_settings_field(
             'show_zero',
-            __('Show Zero Sales', 'sales-display-for-woocommerce'),
+            __('Show Zero Sales', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'show_zero_field'),
             'wsd-settings-general',
             'wsd_main_section'
@@ -98,7 +98,7 @@ class WSD_Settings
 
         add_settings_field(
             'show_on_shop',
-            __('Show On Shop Page', 'sales-display-for-woocommerce'),
+            __('Show On Shop Page', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'show_on_shop_field'),
             'wsd-settings-general',
             'wsd_main_section'
@@ -106,7 +106,7 @@ class WSD_Settings
 
         add_settings_field(
             'display_position',
-            __('Display Position', 'sales-display-for-woocommerce'),
+            __('Display Position', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'display_position_field'),
             'wsd-settings-general',
             'wsd_main_section'
@@ -114,7 +114,7 @@ class WSD_Settings
 
         add_settings_field(
             'prefix',
-            __('Prefix Text', 'sales-display-for-woocommerce'),
+            __('Prefix Text', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'prefix_field'),
             'wsd-settings-general',
             'wsd_main_section'
@@ -122,7 +122,7 @@ class WSD_Settings
 
         add_settings_field(
             'suffix',
-            __('Suffix Text', 'sales-display-for-woocommerce'),
+            __('Suffix Text', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'suffix_field'),
             'wsd-settings-general',
             'wsd_main_section'
@@ -130,7 +130,7 @@ class WSD_Settings
 
         add_settings_field(
             'font_size',
-            __('Font Size', 'sales-display-for-woocommerce'),
+            __('Font Size', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'font_size_field'),
             'wsd-settings-style',
             'wsd_main_style'
@@ -138,7 +138,7 @@ class WSD_Settings
 
         add_settings_field(
             'text_color',
-            __('Text Color', 'sales-display-for-woocommerce'),
+            __('Text Color', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'text_color_field'),
             'wsd-settings-style',
             'wsd_main_style'
@@ -146,7 +146,7 @@ class WSD_Settings
 
         add_settings_field(
             'background_color',
-            __('Background Color', 'sales-display-for-woocommerce'),
+            __('Background Color', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'background_color_field'),
             'wsd-settings-style',
             'wsd_main_style'
@@ -154,7 +154,7 @@ class WSD_Settings
 
         add_settings_field(
             'padding',
-            __('Padding', 'sales-display-for-woocommerce'),
+            __('Padding', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'padding_field'),
             'wsd-settings-style',
             'wsd_main_style'
@@ -162,7 +162,7 @@ class WSD_Settings
 
         add_settings_field(
             'border_top_width',
-            __('Border Top Width', 'sales-display-for-woocommerce'),
+            __('Border Top Width', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'border_top_width_field'),
             'wsd-settings-style',
             'wsd_main_style'
@@ -170,7 +170,7 @@ class WSD_Settings
 
         add_settings_field(
             'border_right_width',
-            __('Border Right Width', 'sales-display-for-woocommerce'),
+            __('Border Right Width', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'border_right_width_field'),
             'wsd-settings-style',
             'wsd_main_style'
@@ -178,7 +178,7 @@ class WSD_Settings
 
         add_settings_field(
             'border_bottom_width',
-            __('Border Bottom Width', 'sales-display-for-woocommerce'),
+            __('Border Bottom Width', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'border_bottom_width_field'),
             'wsd-settings-style',
             'wsd_main_style'
@@ -186,7 +186,7 @@ class WSD_Settings
 
         add_settings_field(
             'border_left_width',
-            __('Border Left Width', 'sales-display-for-woocommerce'),
+            __('Border Left Width', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'border_left_width_field'),
             'wsd-settings-style',
             'wsd_main_style'
@@ -194,7 +194,7 @@ class WSD_Settings
 
         add_settings_field(
             'border_color',
-            __('Border Color', 'sales-display-for-woocommerce'),
+            __('Border Color', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'border_color_field'),
             'wsd-settings-style',
             'wsd_main_style'
@@ -202,7 +202,7 @@ class WSD_Settings
 
         add_settings_field(
             'border_radius',
-            __('Border Radius', 'sales-display-for-woocommerce'),
+            __('Border Radius', 'alterdiv-sales-display-for-woocommerce'),
             array($this, 'border_radius_field'),
             'wsd-settings-style',
             'wsd_main_style'
@@ -265,7 +265,7 @@ class WSD_Settings
 
         if ('style' === $active_tab) {
             if (isset($input['font_size'])) {
-                $sanitized['font_size'] = absint($input['font_size']);
+                $sanitized['font_size'] = $input['font_size'] === '' ? '' : absint($input['font_size']);
             }
 
             if (isset($input['text_color'])) {
@@ -277,23 +277,23 @@ class WSD_Settings
             }
 
             if (isset($input['padding'])) {
-                $sanitized['padding'] = absint($input['padding']);
+                $sanitized['padding'] = $input['padding'] === '' ? '' : absint($input['padding']);
             }
 
             if (isset($input['border_top_width'])) {
-                $sanitized['border_top_width'] = absint($input['border_top_width']);
+                $sanitized['border_top_width'] = $input['border_top_width'] === '' ? '' : absint($input['border_top_width']);
             }
 
             if (isset($input['border_right_width'])) {
-                $sanitized['border_right_width'] = absint($input['border_right_width']);
+                $sanitized['border_right_width'] = $input['border_right_width'] === '' ? '' : absint($input['border_right_width']);
             }
 
             if (isset($input['border_bottom_width'])) {
-                $sanitized['border_bottom_width'] = absint($input['border_bottom_width']);
+                $sanitized['border_bottom_width'] = $input['border_bottom_width'] === '' ? '' : absint($input['border_bottom_width']);
             }
 
             if (isset($input['border_left_width'])) {
-                $sanitized['border_left_width'] = absint($input['border_left_width']);
+                $sanitized['border_left_width'] = $input['border_left_width'] === '' ? '' : absint($input['border_left_width']);
             }
 
             if (isset($input['border_color'])) {
@@ -301,7 +301,7 @@ class WSD_Settings
             }
 
             if (isset($input['border_radius'])) {
-                $sanitized['border_radius'] = absint($input['border_radius']);
+                $sanitized['border_radius'] = $input['border_radius'] === '' ? '' : absint($input['border_radius']);
             }
         }
 
@@ -321,7 +321,7 @@ class WSD_Settings
 
         <input type="checkbox" name="wsd_settings[enable_display]" value="yes" <?php checked($checked, 'yes'); ?> />
 
-        <label><?php esc_html_e('Enable sales counter display', 'sales-display-for-woocommerce'); ?></label>
+        <label><?php esc_html_e('Enable sales counter display', 'alterdiv-sales-display-for-woocommerce'); ?></label>
 
         <?php
     }
@@ -339,7 +339,7 @@ class WSD_Settings
 
         <input type="checkbox" name="wsd_settings[show_on_shop]" value="yes" <?php checked($checked, 'yes'); ?> />
 
-        <label><?php esc_html_e('Display sales counter on shop page', 'sales-display-for-woocommerce'); ?></label>
+        <label><?php esc_html_e('Display sales counter on shop page', 'alterdiv-sales-display-for-woocommerce'); ?></label>
 
         <?php
     }
@@ -357,7 +357,7 @@ class WSD_Settings
 
         ?>
         <input type="checkbox" name="wsd_settings[show_zero]" value="yes" <?php checked($checked); ?> />
-        <label><?php esc_html_e('Display even when sales is 0', 'sales-display-for-woocommerce'); ?></label>
+        <label><?php esc_html_e('Display even when sales is 0', 'alterdiv-sales-display-for-woocommerce'); ?></label>
         <?php
     }
 
@@ -374,15 +374,15 @@ class WSD_Settings
         <select name="wsd_settings[display_position]">
 
             <option value="after_price" <?php selected($value, 'after_price'); ?>>
-                <?php esc_html_e('After Price', 'sales-display-for-woocommerce'); ?>
+                <?php esc_html_e('After Price', 'alterdiv-sales-display-for-woocommerce'); ?>
             </option>
 
             <option value="before_add_to_cart" <?php selected($value, 'before_add_to_cart'); ?>>
-                <?php esc_html_e('Before Add To Cart', 'sales-display-for-woocommerce'); ?>
+                <?php esc_html_e('Before Add To Cart', 'alterdiv-sales-display-for-woocommerce'); ?>
             </option>
 
             <option value="after_add_to_cart" <?php selected($value, 'after_add_to_cart'); ?>>
-                <?php esc_html_e('After Add To Cart', 'sales-display-for-woocommerce'); ?>
+                <?php esc_html_e('After Add To Cart', 'alterdiv-sales-display-for-woocommerce'); ?>
             </option>
 
         </select>
@@ -605,7 +605,7 @@ class WSD_Settings
 
         <div class="wrap">
 
-            <h1><?php esc_html_e('Sales Display for WooCommerce Settings', 'sales-display-for-woocommerce'); ?></h1>
+            <h1><?php esc_html_e('Alterdiv Sales Display for WooCommerce Settings', 'alterdiv-sales-display-for-woocommerce'); ?></h1>
 
             <?php settings_errors(); ?>
 
@@ -613,12 +613,12 @@ class WSD_Settings
 
                 <a href="?page=wsd-settings&tab=general"
                     class="nav-tab <?php echo $active_tab === 'general' ? 'nav-tab-active' : ''; ?>">
-                    <?php esc_html_e('General Settings', 'sales-display-for-woocommerce'); ?>
+                    <?php esc_html_e('General Settings', 'alterdiv-sales-display-for-woocommerce'); ?>
                 </a>
 
                 <a href="?page=wsd-settings&tab=style"
                     class="nav-tab <?php echo $active_tab === 'style' ? 'nav-tab-active' : ''; ?>">
-                    <?php esc_html_e('Style', 'sales-display-for-woocommerce'); ?>
+                    <?php esc_html_e('Style', 'alterdiv-sales-display-for-woocommerce'); ?>
                 </a>
 
             </h2>

@@ -84,41 +84,45 @@ class WSD_Plugin
 
         $css = '';
 
-        if (!empty($options['font_size'])) {
+        if (isset($options['font_size']) && $options['font_size'] !== '') {
             $css .= 'font-size:' . absint($options['font_size']) . 'px;';
         }
 
-        if (!empty($options['text_color'])) {
+        if (isset($options['text_color']) && $options['text_color'] !== '') {
             $css .= 'color:' . esc_attr($options['text_color']) . ';';
         }
 
-        if (!empty($options['background_color'])) {
+        if (isset($options['background_color']) && $options['background_color'] !== '') {
             $css .= 'background:' . esc_attr($options['background_color']) . ';';
         }
 
-        if (!empty($options['padding'])) {
+        if (isset($options['padding']) && $options['padding'] !== '') {
             $css .= 'padding:' . absint($options['padding']) . 'px;';
         }
 
-        $border_color = !empty($options['border_color']) ? $options['border_color'] : '#000';
+        $border_color = (isset($options['border_color']) && $options['border_color'] !== '') ? $options['border_color'] : '#000';
 
-        if (!empty($options['border_top_width'])) {
+        if (isset($options['border_color']) && $options['border_color'] !== '') {
+            $css .= 'border-color:' . esc_attr($options['border_color']) . ';';
+        }
+
+        if (isset($options['border_top_width']) && $options['border_top_width'] !== '') {
             $css .= 'border-top:' . absint($options['border_top_width']) . 'px solid ' . esc_attr($border_color) . ';';
         }
 
-        if (!empty($options['border_right_width'])) {
+        if (isset($options['border_right_width']) && $options['border_right_width'] !== '') {
             $css .= 'border-right:' . absint($options['border_right_width']) . 'px solid ' . esc_attr($border_color) . ';';
         }
 
-        if (!empty($options['border_bottom_width'])) {
+        if (isset($options['border_bottom_width']) && $options['border_bottom_width'] !== '') {
             $css .= 'border-bottom:' . absint($options['border_bottom_width']) . 'px solid ' . esc_attr($border_color) . ';';
         }
 
-        if (!empty($options['border_left_width'])) {
+        if (isset($options['border_left_width']) && $options['border_left_width'] !== '') {
             $css .= 'border-left:' . absint($options['border_left_width']) . 'px solid ' . esc_attr($border_color) . ';';
         }
 
-        if (!empty($options['border_radius'])) {
+        if (isset($options['border_radius']) && $options['border_radius'] !== '') {
             $css .= 'border-radius:' . absint($options['border_radius']) . 'px;';
         }
 
