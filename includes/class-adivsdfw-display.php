@@ -7,7 +7,7 @@ if (!defined('ABSPATH')) {
 /**
  * Handles frontend display of sales counter.
  */
-class WSD_Display
+class ADIVSDFW_Display
 {
 
     /**
@@ -27,7 +27,7 @@ class WSD_Display
     private function init_hooks()
     {
 
-        $options = get_option('wsd_settings');
+        $options = get_option('adivsdfw_settings');
 
         $position = $options['display_position'] ?? 'after_price';
 
@@ -65,7 +65,7 @@ class WSD_Display
 
         }
 
-        add_shortcode('wc_sales_display', array($this, 'sales_shortcode'));
+        add_shortcode('adivsdfw_sales_display', array($this, 'sales_shortcode'));
     }
 
     /**
@@ -76,7 +76,7 @@ class WSD_Display
     public function display_sales_on_single()
     {
 
-        $options = get_option('wsd_settings');
+        $options = get_option('adivsdfw_settings');
 
         // Stop if display is disabled
         if (isset($options['enable_display']) && 'no' === $options['enable_display']) {
@@ -143,7 +143,7 @@ class WSD_Display
 
         $total_sales = $product->get_total_sales();
 
-        $settings = get_option('wsd_settings', array());
+        $settings = get_option('adivsdfw_settings', array());
 
         $show_zero = isset($settings['show_zero']) ? $settings['show_zero'] : 'yes';
         $prefix = isset($settings['prefix']) ? $settings['prefix'] : '';
@@ -156,16 +156,16 @@ class WSD_Display
         $prefix = trim($prefix);
         $suffix = trim($suffix);
 
-        $output = '<div class="wsd-sales-count">';
+        $output = '<div class="adivsdfw-sales-count">';
 
         if (!empty($prefix)) {
-            $output .= '<span class="wsd-prefix">' . esc_html($prefix) . '</span> ';
+            $output .= '<span class="adivsdfw-prefix">' . esc_html($prefix) . '</span> ';
         }
 
-        $output .= '<span class="wsd-number">' . esc_html($total_sales) . '</span>';
+        $output .= '<span class="adivsdfw-number">' . esc_html($total_sales) . '</span>';
 
         if (!empty($suffix)) {
-            $output .= ' <span class="wsd-suffix">' . esc_html($suffix) . '</span>';
+            $output .= ' <span class="adivsdfw-suffix">' . esc_html($suffix) . '</span>';
         }
 
         $output .= '</div>';

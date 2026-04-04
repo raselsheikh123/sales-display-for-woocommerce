@@ -5,7 +5,7 @@ A lightweight WooCommerce plugin that effortlessly displays the total number of 
 ## ✨ Features
 
 * **Display Total Sales:** Show real-time WooCommerce product total sales directly to your visitors.
-* **Flexible Display Options:** Automatically show the sales counter on single product pages and shop pages, or place it anywhere using the `[sdfw_sales_display]` shortcode.
+* **Flexible Display Options:** Automatically show the sales counter on single product pages and shop pages, or place it anywhere using the `[adivsdfw_sales_display]` shortcode.
 * **Zero Sales Visibility:** You have the option to show or hide the counter for products with zero sales.
 * **Custom Prefix & Suffix:** Completely customize the text around the sales number (e.g., "🔥 150 people bought this product").
 * **Display Positions:** Control exactly where the counter appears (After Price, Before Add to Cart, After Add to Cart).
@@ -32,7 +32,7 @@ By default, the plugin will automatically add a sales counter based on the globa
 To manually display the counter anywhere using the WordPress block editor, Elementor, or other page builders, simply insert the included shortcode:
 
 ```
-[sdfw_sales_display]
+[adivsdfw_sales_display]
 ```
 
 ## 👨‍💻 Author

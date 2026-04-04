@@ -4,20 +4,20 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-class WSD_Plugin
+class ADIVSDFW_Plugin
 {
 
     /**
      * The single instance of the class.
      *
-     * @var WSD_Plugin
+     * @var ADIVSDFW_Plugin
      */
     private static $instance = null;
 
     /**
      * Main Instance.
      *
-     * @return WSD_Plugin
+     * @return ADIVSDFW_Plugin
      */
     public static function instance()
     {
@@ -54,11 +54,11 @@ class WSD_Plugin
     private function init_classes()
     {
 
-        require_once WSD_PATH . 'includes/class-wsd-display.php';
-        require_once WSD_PATH . 'includes/class-wsd-settings.php';
+        require_once ADIVSDFW_PATH . 'includes/class-adivsdfw-display.php';
+        require_once ADIVSDFW_PATH . 'includes/class-adivsdfw-settings.php';
 
-        new WSD_Display();
-        new WSD_Settings();
+        new ADIVSDFW_Display();
+        new ADIVSDFW_Settings();
     }
 
     /**
@@ -70,17 +70,17 @@ class WSD_Plugin
     {
 
         wp_enqueue_style(
-            'wsd-style',
-            WSD_URL . 'assets/css/wsd-style.css',
+            'adivsdfw-style',
+            ADIVSDFW_URL . 'assets/css/adivsdfw-style.css',
             array(),
-            WSD_VERSION
+            ADIVSDFW_VERSION
         );
 
         /**
          * Dynamic style
          */
 
-        $options = get_option('wsd_settings');
+        $options = get_option('adivsdfw_settings');
 
         $css = '';
 
@@ -128,9 +128,9 @@ class WSD_Plugin
 
         if (!empty($css)) {
 
-            $dynamic_css = '.wsd-sales-count{' . $css . '}';
+            $dynamic_css = '.adivsdfw-sales-count{' . $css . '}';
 
-            wp_add_inline_style('wsd-style', $dynamic_css);
+            wp_add_inline_style('adivsdfw-style', $dynamic_css);
 
         }
     }

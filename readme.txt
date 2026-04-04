@@ -1,5 +1,5 @@
 === Alterdiv Sales Display for WooCommerce ===
-Contributors: rasel
+Contributors: raselsheikh
 Tags: woocommerce, sales, product sales, sales counter, ecommerce
 Requires at least: 6.0
 Tested up to: 6.9
@@ -50,7 +50,7 @@ Yes. Alterdiv Sales Display for WooCommerce works only if WooCommerce is install
 
 Yes. Use the following shortcode:
 
-[sdfw_sales_display]
+[adivsdfw_sales_display]
 
 = Can I customize the appearance of the sales counter? =
 

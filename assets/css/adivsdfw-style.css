@@ -1,4 +1,4 @@
-.wsd-sales-count {
+.adivsdfw-sales-count {
     font-size: 16px;
     font-weight: 500;
     color: #333;
@@ -7,11 +7,11 @@
     border-left: 5px solid #f42a41;
 }
 
-.wsd-sales-count .wsd-number {
+.adivsdfw-sales-count .adivsdfw-number {
     font-weight: 600;
 }
 
-.wsd-sales-count .wsd-prefix,
-.wsd-sales-count .wsd-suffix {
+.adivsdfw-sales-count .adivsdfw-prefix,
+.adivsdfw-sales-count .adivsdfw-suffix {
     opacity: 0.9;
 }
